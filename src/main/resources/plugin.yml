@@ -1,0 +1,6 @@
+name: AdventSkyBlock
+version: '1.0.0'
+main: fr.cercusmc.adventskyblock.AdventSkyBlock
+api-version: '1.21'
+load: STARTUP
+authors: [ CercusMC ]
